@@ -1,0 +1,66 @@
+[
+  {
+    "id": 101,
+    "title": "Manipulimi i DOM",
+    "category": "Frontend",
+    "hours": 3,
+    "speakerId": 1,
+    "level": "Mesatar"
+  },
+  {
+    "id": 102,
+    "title": "Fetch dhe Async/Await",
+    "category": "JavaScript",
+    "hours": 4,
+    "speakerId": 2,
+    "level": "Avancuar"
+  },
+  {
+    "id": 103,
+    "title": "Array Methods",
+    "category": "JavaScript",
+    "hours": 2,
+    "speakerId": 1,
+    "level": "Mesatar"
+  },
+  {
+    "id": 104,
+    "title": "Siguria e Web API",
+    "category": "Backend",
+    "hours": 3,
+    "speakerId": 3,
+    "level": "Avancuar"
+  },
+  {
+    "id": 105,
+    "title": "Responsive HTML/CSS",
+    "category": "Frontend",
+    "hours": 2,
+    "speakerId": 4,
+    "level": "Fillestar"
+  },
+  {
+    "id": 106,
+    "title": "Parimet UX/UI",
+    "category": "Dizajn",
+    "hours": 3,
+    "speakerId": 4,
+    "level": "Fillestar"
+  },
+  {
+    "id": 107,
+    "title": "Vizualizimi i të dhënave",
+    "category": "Të dhëna",
+    "hours": 5,
+    "speakerId": 3,
+    "level": "Avancuar"
+  },
+  {
+    "id": 108,
+    "title": "Browser APIs dhe Storage",
+    "category": "JavaScript",
+    "hours": 4,
+    "speakerId": 2,
+    "level": "Mesatar"
+  }
+]

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katalogu i Punëtorive — Kapitulli 10</title><link rel="stylesheet" href="styles.css"></head>
+<body><header class="hero"><div class="shell"><p class="eyebrow">Programimi në WWW · Kapitulli 10</p><h1>Katalogu i punëtorive</h1><p>Kërko punëtori, krahaso kohëzgjatjen dhe ruaj të preferuarat në shfletues.</p></div></header>
+<main class="shell"><section class="toolbar" aria-label="Kërkimi dhe filtrimi">
+<label>Kërko sipas titullit <input id="query" type="search" placeholder="p.sh. JavaScript, DOM, Fetch"></label>
+<label>Kategoria <select id="category"><option value="all">Të gjitha</option><option>Frontend</option><option>JavaScript</option><option>Backend</option><option>Dizajn</option><option>Të dhëna</option></select></label>
+<label>Renditja <select id="sort"><option value="hoursDesc">Orët: zbritëse</option><option value="titleAsc">Titulli: A–Z</option></select></label>
+<button id="reload" type="button">Ringarko të dhënat</button></section>
+<p id="status" class="status" role="status" aria-live="polite">Gati për ngarkim.</p>
+<section class="stats" aria-label="Përmbledhje"><article><small>Rezultate</small><strong id="count">0</strong></article><article><small>Orë gjithsej</small><strong id="hours">0</strong></article><article><small>Mesatarja e orëve</small><strong id="average">0</strong></article><article><small>Të preferuara</small><strong id="favCount">0</strong></article></section>
+<div class="columns"><section><div class="section-title"><h2>Punëtoritë</h2><button id="speak" type="button" class="muted">Lexo përmbledhjen</button></div><div id="cards" class="cards" aria-live="polite"></div></section>
+<aside class="side"><h2>Shpërndarja e orëve</h2><p class="hint">Grafikë lokale pa biblioteka të jashtme</p><div id="chart" class="chart"></div><div class="note"><strong>Provoje vetë</strong><p>Filtro një kategori, kontrollo grafikun e orëve dhe shëno një punëtori si të preferuar. Rifresko faqen për të provuar ruajtjen.</p></div></aside></div>
+</main><footer class="shell">Material origjinal mësimor bazuar në konceptet e Connolly &amp; Hoar, <em>Fundamentals of Web Development</em>, edicioni 3, Kapitulli 10.</footer>
+<script type="module" src="./js/app.js"></script><footer style="font:14px system-ui;text-align:center;padding:24px"><a style="color:#116a78" href="https://github.com/arjanyy/Workshop-Catalog">Arjanit Gojani · Kodi në GitHub ↗</a></footer>
+</body></html>
